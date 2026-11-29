@@ -1,0 +1,99 @@
+{
+ "published": "2026-11-29",
+ "updated": "2026-11-29",
+ "last_checked": "Nov 29, 2026",
+ "problem_tag": "Home",
+ "picks": [],
+ "gallery_note": "AI-generated concept images. They show the idea of each cozy corner, not photos of a real room and not a list of items to buy.",
+ "skipped_title": "What I left out",
+ "how_title": "How I put this guide together",
+ "skipped": [
+  "Product links and prices, since this guide is about how to set up the corner, not what to buy.",
+  "Any claim about a specific brand, since none is shown or recommended here.",
+  "Health or behavior advice. For that, ask your vet."
+ ],
+ "slug": "rainy-day-cozy-living-room-ideas",
+ "title": "Rainy Day Cozy Living Room Ideas for a Small Space",
+ "short_title": "Rainy Day Living Room Ideas",
+ "description": "Two rainy day living room corner concepts and six easy tips for a cozy small space: warm light, soft layers, a spot for tea and something to read.",
+ "dek": "Gray light outside, warm light inside. Two concepts and a short checklist for a living room corner made for a rainy day.",
+ "constraint": "Rainy day living room corner, tips only",
+ "meta_count": "2 concepts",
+ "hook": [
+  "A rainy afternoon is easier to enjoy with a good seat, soft light and a place to put your mug. This guide shows two concept corners and a short list of changes that make a small living room feel cozy.",
+  "The images are AI-generated concept pictures, not photos of a real room. They show a mood, not specific products, and none are linked."
+ ],
+ "gallery_title": "Two rainy day corners",
+ "gallery_intro": "One is a sofa-and-coffee-table scene. The other is a reading nook with an armchair by the window.",
+ "gallery": [
+  {
+   "file": "look-01.jpg",
+   "title": "The sofa corner",
+   "alt": "AI-generated concept of a rainy day living room: rain on a window, oatmeal sofa with a knit throw, wood coffee table with tea and books, lit lamp and candle",
+   "colors": [
+    "#CFC5B6"
+   ],
+   "pieces": [
+    "Linen sofa",
+    "Knit throw",
+    "Table lamp",
+    "Mug and books"
+   ]
+  },
+  {
+   "file": "look-02.jpg",
+   "title": "The reading nook",
+   "alt": "AI-generated concept of a rainy day reading nook: boucle armchair by a rain-streaked window with a wool throw, side table with a mug and candle, and a floor lamp",
+   "colors": [
+    "#D4C8B8"
+   ],
+   "pieces": [
+    "Boucle armchair",
+    "Wool throw",
+    "Floor lamp",
+    "Side table"
+   ]
+  }
+ ],
+ "tips_title": "Making a living room cozy on a rainy day",
+ "tips": [
+  {
+   "h": "Layer the light",
+   "p": "Switch the overhead light off and use one or two lamps with warm bulbs instead. Low, warm light at seat height does most of the work."
+  },
+  {
+   "h": "Add soft layers you can reach",
+   "p": "Keep a throw and a pillow within arm's length of the seat. Mixed textures such as knit, wool and linen look cozy in photos and feel it in person."
+  },
+  {
+   "h": "Give the seat a side table",
+   "p": "A small table or stool beside the chair holds the mug, the book and the candle. Without one, everything ends up on the floor."
+  },
+  {
+   "h": "Use candles safely",
+   "p": "If you use a candle, set it on a stable, heat-safe surface away from throws and curtains, and never leave it burning unattended. A battery candle is a simpler option."
+  },
+  {
+   "h": "Add a rug under the seating",
+   "p": "A rug under the front of the sofa or chair makes the corner feel defined and warms a hard floor."
+  },
+  {
+   "h": "Keep it simple",
+   "p": "A few things in a calm palette look more cozy than a crowded corner. Clear the surfaces, then add back what you use."
+  }
+ ],
+ "final_title": "If you do one thing",
+ "final": "Swap one bright overhead light for a lamp with a warm bulb beside your seat. It changes the room more than any new decor.",
+ "how_picked": [
+  "The two concepts show a shared seating corner and a one-person reading nook, since small rooms often have room for only one.",
+  "The tips are general ideas, not safety certification. Follow the maker's directions for any lamp or candle.",
+  "No product is recommended or linked."
+ ],
+ "how_note": "The images are AI-generated concept pictures and show an idea, not a real room.",
+ "hero_alt": "AI-generated concept of a cozy rainy day living room corner with a sofa, lamp and rain on the window",
+ "related": [
+  "cozy-desk-setup-power-and-light-upgrades",
+  "sherwin-williams-living-room-paint-colors-to-compare",
+  "indoor-cat-toys-and-scratchers"
+ ]
+}

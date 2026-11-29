@@ -1,0 +1,99 @@
+{
+ "published": "2026-11-29",
+ "updated": "2026-11-29",
+ "last_checked": "Nov 29, 2026",
+ "problem_tag": "Home",
+ "picks": [],
+ "gallery_note": "AI-generated concept images. They show the idea of each cozy corner, not photos of a real room and not a list of items to buy.",
+ "skipped_title": "What I left out",
+ "how_title": "How I put this guide together",
+ "skipped": [
+  "Product links and prices, since this guide is about how to set up the corner, not what to buy.",
+  "Any claim about a specific brand, since none is shown or recommended here.",
+  "Health or behavior advice. For that, ask your vet."
+ ],
+ "slug": "cat-window-perch-ideas",
+ "title": "Cat Window Perch Ideas for Apartments",
+ "short_title": "Cat Window Perch Ideas",
+ "description": "Two cozy cat window perch concepts for an apartment, plus six tips on mounting, safety and where to put a perch so a cat will use it.",
+ "dek": "A sunny window, a soft shelf and a safe mount. Two concepts and a short checklist for setting up a cat window perch.",
+ "constraint": "Cat window perch, tips only",
+ "meta_count": "2 concepts",
+ "hook": [
+  "Many cats pick the sunniest window in the room. A perch gives that spot a soft seat and a better view. This guide shows two concept perches and the checks to run before you set one up in an apartment.",
+  "The images are AI-generated concept pictures, not photos of a real home, and no pet is shown. They show a mood, not specific products. Check your window, your lease and your cat before you buy or mount anything."
+ ],
+ "gallery_title": "Two cat window perches",
+ "gallery_intro": "One is a window seat shelf with a cushion. The other is a hammock perch on the glass with a small shelf beside it.",
+ "gallery": [
+  {
+   "file": "look-01.jpg",
+   "title": "The window seat",
+   "alt": "AI-generated concept of a cat window perch: a wooden window seat with a cream cushion, folded blanket, small trailing plant and sheer curtains in morning light",
+   "colors": [
+    "#E3D6C2"
+   ],
+   "pieces": [
+    "Wood seat shelf",
+    "Cream cushion",
+    "Sheer curtains",
+    "Trailing plant"
+   ]
+  },
+  {
+   "file": "look-02.jpg",
+   "title": "The glass hammock",
+   "alt": "AI-generated concept of a hammock-style cat window perch on a window with a slim wall shelf, water dish and linen curtains",
+   "colors": [
+    "#D9CDBA"
+   ],
+   "pieces": [
+    "Hammock perch",
+    "Slim shelf",
+    "Linen curtains",
+    "Sheepskin throw"
+   ]
+  }
+ ],
+ "tips_title": "Setting up a cat window perch",
+ "tips": [
+  {
+   "h": "Pick the window your cat already uses",
+   "p": "Watch where your cat sits for a few days. A perch in that window gets used. A perch in a window the cat ignores often does not."
+  },
+  {
+   "h": "Check the weight rating and the mount",
+   "p": "Read the maker's weight limit and mounting directions, and make sure the mount suits your window frame or wall. A shelf should go into a wall stud or use the anchors the maker specifies."
+  },
+  {
+   "h": "Ask your landlord before you drill",
+   "p": "If you rent, check the lease. A suction or clip-on perch may fit the rules better than a drilled shelf, but follow the maker's weight and glass guidance."
+  },
+  {
+   "h": "Keep blind cords and curtain ties out of reach",
+   "p": "Dangling cords are a hazard for cats. Tie them up high or switch to cordless shades."
+  },
+  {
+   "h": "Keep the window secure",
+   "p": "Check that screens fit tightly, and keep the window closed or latched when your cat is on the perch unless the screen is secure."
+  },
+  {
+   "h": "Make it warm and easy to reach",
+   "p": "A cushion you can wash, a step or chair beside the perch and a spot out of cold drafts make the perch more inviting."
+  }
+ ],
+ "final_title": "If you do one thing",
+ "final": "Watch where your cat sits for three days, then put a soft, washable seat there. If the cat uses it, then think about a mounted perch.",
+ "how_picked": [
+  "The two concepts cover a built-in style seat and a clip-on hammock, since those suit owners and renters.",
+  "The tips are general checks, not veterinary advice. For a kitten, a senior cat or a cat with mobility issues, ask your vet.",
+  "No product is recommended or linked."
+ ],
+ "how_note": "The images are AI-generated concept pictures and show an idea, not a real room.",
+ "hero_alt": "AI-generated concept of a sunny window seat set up as a cat perch with a cushion and sheer curtains",
+ "related": [
+  "indoor-cat-toys-and-scratchers",
+  "gifts-for-dog-owners",
+  "cozy-desk-setup-power-and-light-upgrades"
+ ]
+}

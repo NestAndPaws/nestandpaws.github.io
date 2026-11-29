@@ -1,0 +1,99 @@
+{
+ "published": "2026-11-29",
+ "updated": "2026-11-29",
+ "last_checked": "Nov 29, 2026",
+ "problem_tag": "Home",
+ "picks": [],
+ "gallery_note": "AI-generated concept images. They show the idea of each cozy corner, not photos of a real room and not a list of items to buy.",
+ "skipped_title": "What I left out",
+ "how_title": "How I put this guide together",
+ "skipped": [
+  "Product links and prices, since this guide is about how to set up the corner, not what to buy.",
+  "Any claim about a specific brand, since none is shown or recommended here.",
+  "Health or behavior advice. For that, ask your vet."
+ ],
+ "slug": "dog-bed-corner-ideas-cozy-nook",
+ "title": "Dog Bed Corner Ideas: How to Set Up a Cozy Nook",
+ "short_title": "Dog Bed Corner Ideas",
+ "description": "Two cozy dog bed corner concepts and six tips for setting up a calm spot for your dog: where to put it, what goes under it and what to keep out of reach.",
+ "dek": "A bed, a rug, a lamp and a quiet corner. Two concepts and a short checklist to set up a spot your dog will actually use.",
+ "constraint": "Dog bed corner, tips only",
+ "meta_count": "2 concepts",
+ "hook": [
+  "A dog bed in the middle of the floor gets walked around. The same bed tucked into a corner feels more like a den: two walls behind it, a rug under it and soft light nearby. This guide shows two concept corners and the checks worth doing before you set yours up.",
+  "The images are AI-generated concept pictures, not photos of a real room. They show a mood, not specific products. Your dog, your floor and your room will decide what works, so treat this as a starting list."
+ ],
+ "gallery_title": "Two dog bed corners",
+ "gallery_intro": "Both corners use the same ideas: a rounded bed against the wall, something soft underfoot, a warm lamp and a basket for the extras.",
+ "gallery": [
+  {
+   "file": "look-01.jpg",
+   "title": "The corner nest",
+   "alt": "AI-generated concept of a dog bed corner: round bolster bed in a corner with a knit blanket, jute rug, woven basket and a lamp on a wood side table",
+   "colors": [
+    "#D8C7B0"
+   ],
+   "pieces": [
+    "Round bolster bed",
+    "Jute rug",
+    "Woven basket",
+    "Table lamp"
+   ]
+  },
+  {
+   "file": "look-02.jpg",
+   "title": "The sofa-side spot",
+   "alt": "AI-generated concept of a dog bed beside a sofa: round oatmeal bed with a cream knit blanket on a jute rug with a floor lamp and a basket",
+   "colors": [
+    "#CDBBA2"
+   ],
+   "pieces": [
+    "Bolster bed",
+    "Cream knit blanket",
+    "Floor lamp",
+    "Basket"
+   ]
+  }
+ ],
+ "tips_title": "Setting up a dog bed corner",
+ "tips": [
+  {
+   "h": "Pick a quiet corner, not a hallway",
+   "p": "Choose a spot your dog can see the room from but that people do not walk through all day. A corner gives the bed two solid sides and a clear view of the room."
+  },
+  {
+   "h": "Check the bed size against your dog",
+   "p": "Measure your dog lying stretched out and compare it with the size chart on the bed maker's page. A dog that likes to curl up wants a rounded bed with a raised rim. A dog that sprawls wants a flat or larger bed."
+  },
+  {
+   "h": "Put something non-slip underneath",
+   "p": "A bed that slides on a hard floor gets abandoned. A rug with a non-slip pad, or a bed with a grippy base, keeps it in place. Check the rug maker's directions for the pad that suits your floor."
+  },
+  {
+   "h": "Keep cords, plants and small items out of reach",
+   "p": "A lamp cord at nose height is a chew risk, so tuck it behind the furniture or use a cord cover. Check any plant you add against a pet toxicity list such as the ASPCA's before it goes near the corner."
+  },
+  {
+   "h": "Wash the soft parts on a schedule",
+   "p": "Pick a bed or blanket with a cover you can take off, and follow the care label. Fabric you can wash easily is more likely to stay fresh and in use."
+  },
+  {
+   "h": "Keep the water and the lamp away from the bed",
+   "p": "A bowl on the floor beside the bed, not on it, avoids spills on the cushion. Put a lamp on a stable side table or the floor against a wall so a tail cannot knock it over."
+  }
+ ],
+ "final_title": "If you do one thing",
+ "final": "Try the corner for a week before you buy anything new. Move the bed you already have into the quietest corner with a rug under it and see if your dog uses it more.",
+ "how_picked": [
+  "The two concepts show a corner placement and a sofa-side placement, since those are the two spots people ask about most.",
+  "The tips are general checks, not veterinary advice. For a puppy, a senior dog or a dog with health needs, ask your vet which bed and floor surface suits them.",
+  "No product is recommended or linked."
+ ],
+ "how_note": "The images are AI-generated concept pictures and show an idea, not a real room.",
+ "hero_alt": "AI-generated concept of a cozy dog bed corner with a round bed, jute rug, basket and lamp",
+ "related": [
+  "indoor-cat-toys-and-scratchers",
+  "gifts-for-dog-owners",
+  "cozy-desk-setup-power-and-light-upgrades"
+ ]
+}
