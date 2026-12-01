@@ -128,3 +128,15 @@ Same day: footer note no longer mentions Amazon (tools/build_guides.py, tools/re
 ## Wood floor patterns and colors guide (Nov 20, 2026)
 - New tips-only guide `wood-floor-patterns-and-colors-six-looks` (JSON, built page, hero, 6 looks). No products.js change, no build script change. Rebuilt guides index and sitemap.
 - Revert: `git revert <this commit>`.
+
+## Cozy guides 1 to 3 (Nov 29, 2026)
+- Three tips-only guides: dog bed corner, cat window perch, rainy day living room (JSON, built pages, heroes, looks). Guides index and sitemap updated. No products.js change. Entry added Nov 30 (missed at push time).
+- Revert: `git revert 5a45a07`.
+
+## Benjamin Moore living room paint colors guide (Nov 29, 2026)
+- New tips-only guide `benjamin-moore-living-room-paint-colors-to-compare` (JSON, built page, hero, looks). Guides index and sitemap updated. No products.js change. Entry added Nov 30 (missed at push time).
+- Revert: `git revert 2e253a6`.
+
+## Cozy guides 4 and 5 (Nov 30, 2026)
+- Two tips-only guides `cozy-bedside-table-ideas-small-bedroom` and `bookshelf-reading-nook-ideas` (JSON, built pages, heroes 1376x768, 2 looks each at 800x1200). `guides/index.html`: two cards and JSON-LD inserted by hand (a full rebuild drops the hand-built Benjamin Moore card). `sitemap.xml`: 2 lines. No products.js change, no build script change.
+- Revert: `git revert 45cc405`.
