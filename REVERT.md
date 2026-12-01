@@ -144,3 +144,7 @@ Same day: footer note no longer mentions Amazon (tools/build_guides.py, tools/re
 ## Behr living room paint colors guide (Dec 1, 2026)
 - New tips-only guide `behr-living-room-paint-colors-2027` (built page, hero 1376x768, 8 looks at 800x1200). `guides/index.html`: one card and JSON-LD entry inserted by hand. `sitemap.xml`: 1 line. No products.js change, no build script change.
 - Revert: `git revert` the commit titled "Guide: Behr paint colors 2027, 8 living room colors on one wall (tips only)".
+
+## Valspar living room paint colors guide (Dec 1, 2026)
+- New tips-only guide `valspar-living-room-paint-colors-2027` (built page, hero 1376x768, 8 looks at 800x1200). `guides/index.html`: one card and JSON-LD entry inserted by hand. `sitemap.xml`: 1 line. No products.js change, no build script change.
+- Revert: `git revert` the commit titled "Guide: Valspar paint colors 2027, 8 living room colors on one wall (tips only)".
