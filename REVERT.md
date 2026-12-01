@@ -140,3 +140,7 @@ Same day: footer note no longer mentions Amazon (tools/build_guides.py, tools/re
 ## Cozy guides 4 and 5 (Nov 30, 2026)
 - Two tips-only guides `cozy-bedside-table-ideas-small-bedroom` and `bookshelf-reading-nook-ideas` (JSON, built pages, heroes 1376x768, 2 looks each at 800x1200). `guides/index.html`: two cards and JSON-LD inserted by hand (a full rebuild drops the hand-built Benjamin Moore card). `sitemap.xml`: 2 lines. No products.js change, no build script change.
 - Revert: `git revert 45cc405`.
+
+## Behr living room paint colors guide (Dec 1, 2026)
+- New tips-only guide `behr-living-room-paint-colors-2027` (built page, hero 1376x768, 8 looks at 800x1200). `guides/index.html`: one card and JSON-LD entry inserted by hand. `sitemap.xml`: 1 line. No products.js change, no build script change.
+- Revert: `git revert` the commit titled "Guide: Behr paint colors 2027, 8 living room colors on one wall (tips only)".
