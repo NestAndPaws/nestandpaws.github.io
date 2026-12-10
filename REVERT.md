@@ -156,3 +156,7 @@ Same day: footer note no longer mentions Amazon (tools/build_guides.py, tools/re
 ## Dining room paint colors guide (Dec 9, 2026)
 - New tips-only guide `dining-room-paint-colors-one-table-wall` (built page, hero 1376x768, 8 looks at 800x1200). `guides/index.html`: one card and JSON-LD entry inserted by hand. `sitemap.xml`: 1 line. No products.js change, no build script change.
 - Revert: `git revert` the commit titled "Guide: Dining room paint colors, 8 colors on one table wall (tips only)".
+
+## Dining room styles guide (Dec 10, 2026)
+- New tips-only guide `dining-room-decor-ideas-six-styles-one-room` (built page, hero, 6 looks), one card on guides/index.html, one sitemap line. No products.js or build script change.
+- Revert: `git revert <this commit>`.
