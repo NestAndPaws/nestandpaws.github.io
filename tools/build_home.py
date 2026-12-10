@@ -24,13 +24,6 @@ FRESH = [("korcci-suction-cup-hooks-12pack", "Clear suction cup hooks", "Under $
          ("lumigens-6-tier-pants-hangers", "6-tier pants hangers", "Under $15"),
          ("anua-pdrn-hyaluronic-acid-100-cream", "Hyaluronic acid cream", "Under $25")]
 import json, glob
-FEATURED = ["holiday-gift-ideas-2026", "renter-winter-draft-fixes", "no-drill-hooks-for-renters", "indoor-cat-toys-and-scratchers", "simple-k-beauty-routine"]
-def load_guides():
-    gs = {}
-    for f in glob.glob(os.path.join(ROOT, "tools", "guides", "*.json")):
-        g = json.load(open(f, encoding="utf-8")); gs[g["slug"]] = g
-    return [gs[k] for k in FEATURED if k in gs]
-
 CSS = """
     :root { --sage:#5C7A5A; --blush:#F2D9C8; --butter:#F3E7C2; --s1:8px; --s2:12px; --s3:16px; --s4:24px; --s5:32px; --s6:48px; --s7:72px; --ease:cubic-bezier(.22,1,.36,1); }
     @media (prefers-reduced-motion:no-preference) { html { scroll-behavior:smooth; } }
@@ -103,8 +96,12 @@ CSS = """
 
 def build():
     floats = "".join(f'<span class="float f{n+1}" aria-hidden="true"><img src="{img(i,260,260)}" alt=""></span>' for n, i in enumerate(["korcci-suction-cup-hooks-12pack", "meohui-cat-wand-toys-2pack", "cisily-sink-caddy", "cosrx-snail-mucin", "kitty-city-xl-cat-scratcher-pads-3pack", "innqoo-candle-warmer-lamp", "dog-cooling-mat", "lumigens-6-tier-pants-hangers", "anua-pdrn-hyaluronic-acid-100-cream", "yasonic-adhesive-shower-caddy-2pack"]))
-    tick = "".join(f"<span>{t}</span>" for t in ["Independent", "Researched from listings", "Checked Oct 2026"])
-    gcards = "".join(f'<a class="gcard reveal" href="/guides/{g["slug"]}.html"><div class="gimg"><img src="/images/guides/hero/{g["slug"]}.jpg" alt="" width="1376" height="768" loading="lazy"></div><div class="gbody"><p class="gmeta"><b>{E(g["problem_tag"])} guide</b>, {E(g["meta_count"]) if g.get("meta_count") else str(len(g["picks"])) + " picks"}</p><h3>{E(g["title"])}</h3><p>{E(g["dek"])}</p></div></a>' for g in load_guides())
+    tick = "".join(f"<span>{t}</span>" for t in ["Independent", "Researched from listings", "AI concept images labeled"])
+    idx = open(os.path.join(ROOT, "guides", "index.html"), encoding="utf-8").read()
+    gcards = ""
+    for slug, card in re.findall(r'<a class="gx[^"]*" href="/guides/([^"]+)\.html">(.*?)</a>', idx, re.S)[:5]:
+        g = {k: re.search(rf'class="gx-{k}">(.*?)</span>', card, re.S)[1] for k in ("tag", "title", "dek", "meta")}
+        gcards += f'<a class="gcard reveal" href="/guides/{slug}.html"><div class="gimg"><img src="/images/guides/hero/{slug}.jpg" alt="" width="1376" height="768" loading="lazy"></div><div class="gbody"><p class="gmeta"><b>{g["tag"]}</b>, {g["meta"]}</p><h3>{g["title"]}</h3><p>{g["dek"]}</p></div></a>'
     fresh = "".join(f'<a class="fcard" href="/products/{i}.html"><img src="{img(i,420,420)}" alt="{E(t)}" loading="lazy"><div>{E(t)}<small>{b}</small></div></a>' for i, t, b in FRESH)
     tiles = "".join(f'<a class="tile" href="/{u}"><img src="{img(i,720,540)}" alt="" loading="lazy"><b>{E(n)}</b><span>{E(s)}</span></a>' for u, n, s, i in CATS)
     body = f'''<header class="hero">
@@ -129,8 +126,8 @@ def build():
   <div class="hero-inner">
     <div class="brand-tag">@NestandPaws</div>
     <h1>Nest <em>&amp;</em> Paws</h1>
-    <p class="hero-sub">Home, pet and beauty picks, researched so you do not have to.</p>
-    <div class="chips"><span>Renter fixes</span><span>Home &amp; Kitchen</span><span>Pets</span><span>Beauty</span></div>
+    <p class="hero-sub">Paint, floors and room styles, compared side by side before you buy.</p>
+    <div class="chips"><span>Paint colors</span><span>Floors</span><span>Room styles</span><span>Renter fixes</span></div>
     <div class="search-wrap">
       <input type="text" id="search-input" placeholder="Search picks: hooks, scratcher, serum..." autocomplete="off" aria-label="Search finds">
     </div>

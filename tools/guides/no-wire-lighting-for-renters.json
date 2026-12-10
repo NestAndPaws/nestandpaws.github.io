@@ -11,7 +11,7 @@
   "problem_tag": "Renter",
   "hook": [
     "Rental lighting is stuck with the fixtures the landlord chose. These three picks add light with no wiring: they charge by USB, stick on, or attach with magnets.",
-    "I did not test these. I read each listing and use only what it says, so check the details on the page before you buy."
+    "We did not test these. We read each listing and use only what it says, so check the details on the page before you buy."
   ],
   "skipped": [
     "Anything where the listing does not say what the item is or what size it is.",

@@ -164,3 +164,7 @@ Same day: footer note no longer mentions Amazon (tools/build_guides.py, tools/re
 ## llms.txt rewrite (Dec 10, 2026)
 - Rewrote `llms.txt` to the guides-first description with the full guide list. No page, script or products.js change.
 - Revert: `git revert` the commit titled "llms.txt: rewrite for the guides-first site".
+
+## Site copy aligned to the guides-first strategy (Dec 10, 2026)
+- Home, guides index, About, Start here, footer tagline, five first-person product titles, one beauty outcome line, guide headings and test notes moved off first-person "I", "See it on Amazon" to "Find it on Amazon", removed "Links go to Amazon", matching tools/ build strings.
+- Revert: `git revert` the commit titled "Site copy: align with guides-first strategy".

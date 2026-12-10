@@ -2094,7 +2094,7 @@ const PRODUCTS = [
 
   {
     id: "massage-gun",
-    title: "My dad finally takes 10 minutes for himself — this under $50 Amazon find",
+    title: "Compact massage gun with heat",
     category: "seasonal",
     price: 49.99,
     price_bracket: "Under $50",
@@ -2109,7 +2109,7 @@ const PRODUCTS = [
 
   {
     id: "wallet",
-    title: "He thinks I spent way more — this wallet is under $25 from Amazon",
+    title: "Slim leather wallet with RFID lining",
     category: "seasonal",
     price: 24.99,
     price_bracket: "Under $25",
@@ -2124,7 +2124,7 @@ const PRODUCTS = [
 
   {
     id: "mirror",
-    title: "Everyone asks where I got this mirror",
+    title: "Decorative wall mirror for renters",
     category: "home",
     price: 49.99,
     price_bracket: "Under $50",
@@ -2139,7 +2139,7 @@ const PRODUCTS = [
 
   {
     id: "snuffle-mat",
-    title: "My dog finally focused for 20 mins — this mat changed everything",
+    title: "Snuffle mat for dog enrichment",
     category: "pets",
     price: 14.99,
     price_bracket: "Under $15",
@@ -2154,7 +2154,7 @@ const PRODUCTS = [
 
   {
     id: "hair-oil",
-    title: "Everyone's asking what I put in my hair — under $15 from Amazon",
+    title: "Lightweight hair oil for shine",
     category: "beauty",
     price: 12.99,
     price_bracket: "Under $15",

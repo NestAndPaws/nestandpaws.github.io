@@ -76,7 +76,7 @@ def footer_html():
     about = "".join(f'<a href="{u}"{x}>{E(t)}</a>' for u, t, x in [("/start-here.html", "Start here", ""), ("/about.html", "About", ""), ("/privacy.html", "Privacy", ""),
                                                                    ("https://pinterest.com/NestandPaws", "Pinterest", ' target="_blank" rel="noopener"')])
     return ('<footer class="site-footer">\n  <div class="foot-grid">\n'
-            '    <div><p class="foot-brand">Nest &amp; Paws</p><p class="foot-tag">Independent picks for small spaces, pets and everyday routines. Researched from listings, not tested by us.</p></div>\n'
+            '    <div><p class="foot-brand">Nest &amp; Paws</p><p class="foot-tag">Independent guides for renters and small homes: paint, floors, room styles and small-space fixes. Researched from listings, not tested by us.</p></div>\n'
             f'    <div><p class="foot-h">Browse</p><div class="foot-links">{cols}</div></div>\n'
             f'    <div><p class="foot-h">About</p><div class="foot-links">{about}</div></div>\n  </div>\n'
             '  <p class="foot-note">Independent. Prices change, so check the listing. Product images are illustrations, not photos of the item.</p>\n'

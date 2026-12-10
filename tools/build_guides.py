@@ -63,7 +63,7 @@ def buttons(p, g):
     if len(w) > 1 or (len(w) == 1 and (str(g.get("slug", "")).startswith("gift") or g.get("name_retailer"))):  # Nov 2: gift guides name a single retailer
         b = "".join(f'<a class="btn" href="{x["url"]}" target="_blank" rel="noopener noreferrer">Find it on {esc(x["retailer"])} →</a> ' for x in w)
         return f'<div class="btn-row" style="display:flex;flex-wrap:wrap;gap:8px">{b}</div>'
-    return f'<a class="btn" href="{link(p)}" target="_blank" rel="noopener noreferrer">{esc(g.get("cta_text", "See it on Amazon →"))}</a>'
+    return f'<a class="btn" href="{link(p)}" target="_blank" rel="noopener noreferrer">{esc(g.get("cta_text", "Find it on Amazon →"))}</a>'
 
 
 def rating_chip(p):
@@ -241,7 +241,7 @@ def render_guide(g, all_guides):
     <p class="g-kicker">{esc(g["problem_tag"])} guide · {esc(g["constraint"])}</p>
     <h1>{esc(g["title"])}</h1>
     <p class="g-dek">{esc(g["dek"])}</p>
-    <p class="g-by">By Nest &amp; Paws · Checked {esc(g["last_checked"])} · <a href="/start-here.html">How I pick</a></p>
+    <p class="g-by">By Nest &amp; Paws · Checked {esc(g["last_checked"])} · <a href="/start-here.html">How we research</a></p>
     {disc}
   </header>
   {hero}
@@ -256,11 +256,11 @@ def render_guide(g, all_guides):
     <p>{esc(g["final"])}</p>
   </section>
   <section class="g-section">
-    <h2>{esc(g.get("skipped_title", "What I skipped"))}</h2>
+    <h2>{esc(g.get("skipped_title", "What was skipped"))}</h2>
     <ul>{skipped}</ul>
   </section>
   <section class="g-section">
-    <h2>{esc(g.get("how_title", "How I picked"))}</h2>
+    <h2>{esc(g.get("how_title", "How these were picked"))}</h2>
     <ul>{how}</ul>
     <p class="g-note">Not tested by us. {esc(g["how_note"]) if g.get("how_note") else "Ratings and review notes come from the Amazon listing on " + esc(g["last_checked"]) + "; review summaries on Amazon are generated from customer reviews. Prices are brackets because Amazon prices change. Product images on this page are illustrations."}</p>
   </section>
@@ -301,7 +301,7 @@ def render_index(all_guides):
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Guides | Nest &amp; Paws</title>
-  <meta name="description" content="Short buying guides for renters, pet owners and small homes. Each one matches picks to a job, notes the catch, and says how it was chosen.">
+  <meta name="description" content="Compare paint colors, floors and room styles in the same room, or fix one small-space problem. Researched guides for renters and small homes.">
   <link rel="canonical" href="{url}">
   {FONTS}
   <link rel="stylesheet" href="/shared.css">
@@ -316,8 +316,8 @@ def render_index(all_guides):
 <main class="guide guide-wide">
   <header class="g-head">
     <p class="g-kicker">Guides</p>
-    <h1>Guides for renters, pets and small homes</h1>
-    <p class="g-dek">Each guide starts with a problem, shows a few picks, and says what can go wrong.</p>
+    <h1>Guides for renters and small homes</h1>
+    <p class="g-dek">Compare paint, floors and room styles side by side, or fix one small-space problem. Each guide says what to watch for.</p>
   </header>
   <section class="gx-grid">
 {chr(10).join(items)}
