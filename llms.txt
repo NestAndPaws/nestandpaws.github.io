@@ -1,34 +1,100 @@
 # Nest & Paws
 
-> Nest & Paws is a curated home and living guide that publishes a small, deliberate selection of Amazon finds each week across home and kitchen, pets, beauty, and renter-friendly living. Each pick is chosen individually and published with a written reason it earned its place. Nothing is auto-generated from a bestseller feed, and no brand pays for placement.
+> Nest & Paws is an independent research desk for renters and small homes. It publishes guides that compare paint colors, floors, room styles and small-space fixes, usually shown side by side in the same room so one change is easy to judge. Picks are researched from listings and maker information. They are not tested by us.
 
-## How Picks Are Chosen
-- Picks are added a few at a time, not pulled from a bestseller feed. If nothing is good enough, nothing gets added.
-- Every product must be currently available and solve one specific, nameable problem.
-- Renter-friendly picks must be removable, no-drill, or peel-and-stick, so they work in apartments and rentals.
-- Picks are grouped into clear price brackets so a shopper knows what tier they are in before clicking.
-- Small-space and small-budget usability is weighted over brand name.
-
-## Categories
-- [Home & Kitchen](https://nestandpaws.github.io/home.html): Kitchen tools, storage, organizers, and everyday home upgrades
-- [Renter Friendly](https://nestandpaws.github.io/renter.html): No-drill, removable, and peel-and-stick upgrades for apartments and rentals
-- [Pets](https://nestandpaws.github.io/pets.html): Dog and cat products chosen for daily use, not novelty
-- [Beauty](https://nestandpaws.github.io/beauty.html): Hair and skincare picks, weighted toward hair
-- [Under $25](https://nestandpaws.github.io/under25.html): Every pick across all categories under $25
-- [Wedding Table Decor](https://nestandpaws.github.io/wedding.html): Table decor, centerpieces, and hosting pieces
-- [Seasonal](https://nestandpaws.github.io/seasonal.html): The current seasonal and gifting edit
+## How to Read These Guides
+- Room and color images are AI-generated concepts, not photographs of real rooms or real products. Check a physical paint or floor sample before buying.
+- Many guides are tips only and sell nothing. Where a guide names products, check the retailer listing for exact details.
+- Prices appear as brackets only. Check the retailer for the current price.
+- No brand pays for placement. Product links do not currently earn the site anything. If that changes, a plain disclosure will appear above any link that does.
 
 ## Start Here
-- [About and how picks are chosen](https://nestandpaws.github.io/about.html): Selection rules, funding and how images are made
-- [Sitemap](https://nestandpaws.github.io/sitemap.xml): Every product page
-- [All Categories](https://nestandpaws.github.io/): Full index with search across every pick, plus live entry points to current Amazon offers and Prime
+- [All guides](https://nestandpaws.github.io/guides/index.html): The full list, newest additions included
+- [Start here](https://nestandpaws.github.io/start-here.html): How picks are researched and chosen
+- [About](https://nestandpaws.github.io/about.html): Selection rules, funding and how images are made
 
-## About
-Nest & Paws is an independent editorial site. It is not affiliated with, endorsed by, or operated by Amazon. Product links go to Amazon and do not currently earn the site anything. If that changes, a plain disclosure will appear above any link that does.
+## Paint and Floor Color Comparisons
+- [8 Bedroom Wall Colors on One Paneled Wall, Navy to Alabaster](https://nestandpaws.github.io/guides/bedroom-wall-paint-colors-on-paneled-wall.html)
+- [8 Kitchen Cabinet Paint Colors on One Kitchen, Navy to Alabaster](https://nestandpaws.github.io/guides/kitchen-cabinet-paint-colors-to-compare.html)
+- [Bathroom Vanity Paint Colors: 8 Sherwin-Williams Picks](https://nestandpaws.github.io/guides/bathroom-vanity-paint-colors-to-compare.html)
+- [Behr Paint Colors 2027: 8 Living Room Colors on One Wall](https://nestandpaws.github.io/guides/behr-living-room-paint-colors-2027.html)
+- [Benjamin Moore Living Room Paint Colors: 8 Colors on One Wall](https://nestandpaws.github.io/guides/benjamin-moore-living-room-paint-colors-to-compare.html)
+- [Dining Room Paint Colors: 8 Ways to Paint One Table Wall](https://nestandpaws.github.io/guides/dining-room-paint-colors-one-table-wall.html)
+- [Entryway Paint Colors: 5 Wall Colors in One Entry](https://nestandpaws.github.io/guides/entry-wall-paint-colors-to-compare.html)
+- [Floor Patterns: Herringbone, Chevron, Straight and Wide Plank](https://nestandpaws.github.io/guides/floor-patterns-herringbone-chevron-to-compare.html)
+- [Front Door Paint Colors for a Red Brick House](https://nestandpaws.github.io/guides/front-door-paint-colors-red-brick-house.html)
+- [Front Door Paint Colors to Compare: 8 Sherwin-Williams Picks](https://nestandpaws.github.io/guides/front-door-paint-colors-to-compare.html)
+- [Hardwood Floor Stain Colors: 6 Tones on One Floor](https://nestandpaws.github.io/guides/hardwood-floor-stain-colors-to-compare.html)
+- [Home Office Paint Colors: 8 Ways to Paint One Desk Wall](https://nestandpaws.github.io/guides/home-office-paint-colors-desk-wall.html)
+- [LVP Floor Colors: 6 Tones in One Open Room](https://nestandpaws.github.io/guides/lvp-floor-colors-six-tones-one-open-room.html)
+- [Sherwin-Williams Living Room Paint Colors: 8 Colors on One Wall](https://nestandpaws.github.io/guides/sherwin-williams-living-room-paint-colors-to-compare.html)
+- [Valspar Paint Colors 2027: 8 Living Room Colors on One Wall](https://nestandpaws.github.io/guides/valspar-living-room-paint-colors-2027.html)
+- [Wood Floor Patterns and Colors: 6 Looks in One Hall](https://nestandpaws.github.io/guides/wood-floor-patterns-and-colors-six-looks.html)
 
-## Notes
-- Product lifestyle images are AI-assisted illustrations; check the Amazon listing for exact product details.
-- Prices are shown as brackets only; check Amazon for the current price.
+## Room Style Comparisons
+- [5 Empty Rooms Furnished: One Hero Piece Per Room, Plus Renter-Safe Swaps](https://nestandpaws.github.io/guides/empty-room-to-furnished-five-rooms.html)
+- [5 Kitchen Styles in One Kitchen, Modern to Coastal](https://nestandpaws.github.io/guides/kitchen-styles-one-kitchen.html)
+- [6 Bedroom Furniture Styles in One Room, Organic Modern to Japandi](https://nestandpaws.github.io/guides/bedroom-furniture-styles-one-room.html)
+- [6 Entryway Styles in One Entryway, Vintage to Boho](https://nestandpaws.github.io/guides/entryway-styles-one-entryway.html)
+- [6 Living Room Furniture Styles in One Room, Organic Modern to Japandi](https://nestandpaws.github.io/guides/living-room-furniture-styles-one-room.html)
+- [Bathroom Decor Ideas: 5 Styles in One Small Bath](https://nestandpaws.github.io/guides/bathroom-decor-ideas-five-styles-one-bath.html)
+- [Dining Room Decor Ideas: 6 Styles in One Room](https://nestandpaws.github.io/guides/dining-room-decor-ideas-six-styles-one-room.html)
+
+## Renter, Storage and Cozy Home Ideas
+- [Bookshelf Reading Nook Ideas for Small Spaces](https://nestandpaws.github.io/guides/bookshelf-reading-nook-ideas.html)
+- [Cozy Bedside Table Ideas for a Small Bedroom](https://nestandpaws.github.io/guides/cozy-bedside-table-ideas-small-bedroom.html)
+- [Cozy Desk Setup: 5 Power and Light Upgrades](https://nestandpaws.github.io/guides/cozy-desk-setup-power-and-light-upgrades.html)
+- [Entryway Storage Ideas: 5 Setups in One Small Entry](https://nestandpaws.github.io/guides/entryway-storage-ideas-five-setups-one-entry.html)
+- [No-Drill Hooks for Renters That Hold](https://nestandpaws.github.io/guides/no-drill-hooks-for-renters.html)
+- [No-Wire Lighting for Renters: Under-Cabinet and Wall Lights](https://nestandpaws.github.io/guides/no-wire-lighting-for-renters.html)
+- [Rainy Day Cozy Living Room Ideas for a Small Space](https://nestandpaws.github.io/guides/rainy-day-cozy-living-room-ideas.html)
+- [Small Kitchen Organization: Four Picks for Cabinets and Pantries](https://nestandpaws.github.io/guides/small-kitchen-organization.html)
+- [Stop Winter Drafts in a Rental Apartment](https://nestandpaws.github.io/guides/renter-winter-draft-fixes.html)
+- [Work-From-Home Desk Setup: Four Picks for a Cleaner Desk](https://nestandpaws.github.io/guides/work-from-home-desk-setup.html)
+
+## Pet Guides
+- [Cat Window Perch Ideas for Apartments](https://nestandpaws.github.io/guides/cat-window-perch-ideas.html)
+- [Dog Bed Corner Ideas: How to Set Up a Cozy Nook](https://nestandpaws.github.io/guides/dog-bed-corner-ideas-cozy-nook.html)
+- [Indoor Cat Toys and Scratchers Under $20](https://nestandpaws.github.io/guides/indoor-cat-toys-and-scratchers.html)
+- [Pet Hair and Daily Care: Four Picks for Dogs and Cats](https://nestandpaws.github.io/guides/pet-hair-and-daily-care.html)
+
+## Gift Guides
+- [Gift Ideas Under $100: Home, Renter and Dog Picks](https://nestandpaws.github.io/guides/gift-ideas-under-100.html)
+- [Gift Ideas Under $200: Kitchen, Tech and Pet Picks](https://nestandpaws.github.io/guides/gift-ideas-under-200.html)
+- [Gift Ideas Under $25: Kitchen, Home and Dog Picks](https://nestandpaws.github.io/guides/gift-ideas-under-25.html)
+- [Gift Ideas Under $500: Splurge-Worthy Home and Dog Picks](https://nestandpaws.github.io/guides/gift-ideas-under-500.html)
+- [Gift Ideas Under $50: Home, Renter and Dog Picks](https://nestandpaws.github.io/guides/gift-ideas-under-50.html)
+- [Gifts for Dog Owners: Four Picks Under $50](https://nestandpaws.github.io/guides/gifts-for-dog-owners.html)
+- [Holiday Gift Ideas 2026: Five Picks, Two Price Bands](https://nestandpaws.github.io/guides/holiday-gift-ideas-2026.html)
+- [Home and Kitchen Gift Ideas: Five Picks Under $50](https://nestandpaws.github.io/guides/home-and-kitchen-gift-ideas.html)
+
+## Outfit Guides
+- [12 Fall Outfit Ideas for Kids, Built From Cozy Basics](https://nestandpaws.github.io/guides/fall-outfit-ideas-for-kids.html)
+- [12 Fall Outfit Ideas for Men, Built From Earth Tones](https://nestandpaws.github.io/guides/fall-outfit-ideas-for-men.html)
+- [12 Fall Outfit Ideas for Women, Built From Earth Tones](https://nestandpaws.github.io/guides/fall-outfit-ideas-for-women.html)
+- [Fall Capsule Wardrobe for Kids: 20 Pieces, 625 Outfits](https://nestandpaws.github.io/guides/fall-capsule-wardrobe-for-kids-625-outfits.html)
+- [Fall Capsule Wardrobe for Men: 20 Pieces, 625 Outfits](https://nestandpaws.github.io/guides/fall-capsule-wardrobe-for-men-625-outfits.html)
+- [Fall Capsule Wardrobe for Women: 20 Pieces, 625 Outfits](https://nestandpaws.github.io/guides/fall-capsule-wardrobe-for-women-625-outfits.html)
+
+## Beauty Guides
+- [A Simple K-Beauty Routine in Four Steps](https://nestandpaws.github.io/guides/simple-k-beauty-routine.html)
+- [Hair Care Picks: Detangle, Repair, Shine, Curl](https://nestandpaws.github.io/guides/hair-repair-and-shine-picks.html)
+
+## Product Categories
+- [Renter Friendly](https://nestandpaws.github.io/renter.html)
+- [Home and Kitchen](https://nestandpaws.github.io/home.html)
+- [Pets](https://nestandpaws.github.io/pets.html)
+- [Beauty](https://nestandpaws.github.io/beauty.html)
+- [Fashion](https://nestandpaws.github.io/fashion.html)
+- [Under $25](https://nestandpaws.github.io/under25.html)
+- [Wedding Table Decor](https://nestandpaws.github.io/wedding.html)
+- [Seasonal](https://nestandpaws.github.io/seasonal.html)
+
+## Elsewhere
+- [Pinterest](https://pinterest.com/NestandPaws)
+- [Instagram](https://www.instagram.com/nest_and_paws/)
+- [TikTok](https://www.tiktok.com/@nest_and_paws)
+- [Sitemap](https://nestandpaws.github.io/sitemap.xml)
 
 ## Last Updated
-2026-10-04
+2026-12-10

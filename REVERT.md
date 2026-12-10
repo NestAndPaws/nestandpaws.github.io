@@ -160,3 +160,7 @@ Same day: footer note no longer mentions Amazon (tools/build_guides.py, tools/re
 ## Dining room styles guide (Dec 10, 2026)
 - New tips-only guide `dining-room-decor-ideas-six-styles-one-room` (built page, hero, 6 looks), one card on guides/index.html, one sitemap line. No products.js or build script change.
 - Revert: `git revert <this commit>`.
+
+## llms.txt rewrite (Dec 10, 2026)
+- Rewrote `llms.txt` to the guides-first description with the full guide list. No page, script or products.js change.
+- Revert: `git revert` the commit titled "llms.txt: rewrite for the guides-first site".
